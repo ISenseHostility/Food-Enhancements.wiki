@@ -101,7 +101,7 @@
 ## Jelly
 ![image](https://user-images.githubusercontent.com/76401410/184557977-7f9a4a9e-2c34-4dee-b7e7-f8b05c1857b5.png)
 ### Allowed Ingredients
-![image](https://user-images.githubusercontent.com/76401410/184557990-4981e834-b574-49f1-9d06-5e0fbdc6b0aa.png)
+![image](https://user-images.githubusercontent.com/76401410/184557990-4981e834-b574-49f1-9d06-5e0fbdc6b0aa.png)   
 Using different ingredients results in different colored jellies.
 
 ## Honey Roast Chicken
