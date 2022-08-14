@@ -32,6 +32,9 @@
 ## Sweet Berry Pie
 ![image](https://user-images.githubusercontent.com/76401410/180327406-06585040-b1ac-4a97-b59e-c04a763fb516.png)
 
+## Glow Berry Pie
+![image](https://user-images.githubusercontent.com/76401410/184557894-fb764704-4e19-4c16-9822-f0522896aed4.png)
+
 ## Golden Berries
 ![image](https://user-images.githubusercontent.com/76401410/180327432-8f00b04b-5bb7-4cb8-9b19-f846f442aa9a.png)
 
@@ -73,6 +76,32 @@
 
 ## Cake Slice
 ![image](https://user-images.githubusercontent.com/76401410/180327870-edce8b31-0ed0-48d4-82ce-d4e7cace9db8.png)
+
+## Marshmallow
+![image](https://user-images.githubusercontent.com/76401410/184557915-8ee73e53-0cfd-46f6-bc04-ecc6d25c9946.png)
+
+## Marshmallow on a Stick
+![image](https://user-images.githubusercontent.com/76401410/184557930-b8919f32-ade4-46bf-b0bb-d4a6451770b6.png)
+
+## Burnt Marshmallow
+![image](https://user-images.githubusercontent.com/76401410/184557934-18ba188f-5455-403a-ba3b-ccb26a80f848.png)
+
+## Burnt Marshmallow on a Stick
+![image](https://user-images.githubusercontent.com/76401410/184557943-c5857c10-81e1-4fa0-8c34-c4e5da36d508.png)
+
+## Smoldering Marshmallow
+![image](https://user-images.githubusercontent.com/76401410/184557948-fb3a2b85-c88a-4038-8998-2a3e08a738a2.png)
+
+## Caramel
+![image](https://user-images.githubusercontent.com/76401410/184557958-be8c64cf-3af5-4811-b4dd-b7bac3e0411f.png)
+
+## Caramel Apple
+![image](https://user-images.githubusercontent.com/76401410/184557967-c5f36a5e-b6da-4ccc-b285-e2c9e146281b.png)
+
+## Jelly
+![image](https://user-images.githubusercontent.com/76401410/184557977-7f9a4a9e-2c34-4dee-b7e7-f8b05c1857b5.png)
+### Allowed Ingredients
+![image](https://user-images.githubusercontent.com/76401410/184557990-4981e834-b574-49f1-9d06-5e0fbdc6b0aa.png)
 
 ## Honey Roast Chicken
 ![image](https://user-images.githubusercontent.com/76401410/180327891-33736263-90c6-4274-8565-cd1de879d402.png)
