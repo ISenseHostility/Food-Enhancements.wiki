@@ -98,6 +98,24 @@
 ## Caramel Apple
 ![image](https://user-images.githubusercontent.com/76401410/184557967-c5f36a5e-b6da-4ccc-b285-e2c9e146281b.png)
 
+## Caramel Melon
+![caramel_melon_recipe](https://user-images.githubusercontent.com/76401410/185252821-39e279a1-4ef1-4827-825e-38fd82bdead3.png)   
+
+## Caramel Pumpkin
+![caramel_pumpkin_recipe](https://user-images.githubusercontent.com/76401410/185252830-f3e825db-38ab-4915-99d2-9d198f458cd9.png)   
+
+## Caramel Sweet Berries
+![caramel_sweet_berries_recipe](https://user-images.githubusercontent.com/76401410/185252843-e1514680-62bd-4619-ad65-4b226d545baa.png)   
+
+## Caramel Glow Berries
+![caramel_glow_berries_recipe](https://user-images.githubusercontent.com/76401410/185252802-fab8116e-8012-41f5-9258-1f17d3d103e3.png)   
+
+## Caramel Chorus
+![caramel_chorus_recipe](https://user-images.githubusercontent.com/76401410/185252769-119ee014-3301-4de9-82a0-f26df61c1123.png)   
+
+## Caramel Chocolate
+![caramel_chocolate_recipe](https://user-images.githubusercontent.com/76401410/185252749-c3d196ae-6b10-44f8-9b9c-5a7cb8fc5df5.png)   
+
 ## Jelly
 ![image](https://user-images.githubusercontent.com/76401410/184557977-7f9a4a9e-2c34-4dee-b7e7-f8b05c1857b5.png)
 ### Allowed Ingredients
